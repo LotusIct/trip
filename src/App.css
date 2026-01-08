@@ -17,6 +17,11 @@
   box-sizing: border-box;
   font-family: 'Segoe UI', Roboto, sans-serif;
 }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
 
 body {
   background-color: var(--branco);
@@ -97,7 +102,7 @@ img {
 .header {
   position: relative;
   text-align: center;
-  min-height: 80vh;
+  min-height: 120vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -128,9 +133,10 @@ img {
 }
 
 .header h3 {
-  font-size: 1.5rem;
+  font-size: 2rem;
+  width: 600px;
   color: var(--branco);
-  margin-top: 1rem;
+  margin-top: 10rem;
 }
 
 /* Responsivo */

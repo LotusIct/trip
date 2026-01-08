@@ -97,7 +97,7 @@ textarea:valid {
 
 .newsletter-form input {
   padding: 0.8rem 1rem;
-  border-radius: 10px;
+  border-radius: 10px 0px 0px 10px;
   border: 2px solid #FA9805;
   font-size: 1rem;
   width: 250px;
@@ -110,11 +110,12 @@ textarea:valid {
   color: white;
   font-weight: 600;
   border: none;
-  border-radius: 10px;
+  border-radius: 0px 10px 10px 0px;
   padding: 0.8rem 1.2rem;
   display: flex;
   align-items: center;
   gap: 8px;
+  margin-left: -10px;
   cursor: pointer;
   transition: background 0.3s ease;
 }
@@ -135,6 +136,7 @@ textarea:valid {
   flex-direction: column;
   gap: 12px;
   margin-top: 1rem;
+  width: 350px;
 }
 
 .contato-form input,

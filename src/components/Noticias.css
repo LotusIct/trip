@@ -29,7 +29,7 @@
   background: #fff;
   border-radius: 12px;
   overflow: hidden;
-  height: 380px;
+  height: 450px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -44,7 +44,7 @@
 
 .noticia-card img {
   width: 100%;
-  height: 160px;
+  height: 190px;
   object-fit: cover;
 }
 
@@ -69,19 +69,24 @@
   color: #555;
   line-height: 1.4;
   margin-bottom: 0.8rem;
+  height: 100px !important;
 }
 
 .noticia-info a {
   font-size: 0.9rem;
-  color: #4ea1a0;
+  color: white;
   text-decoration: none;
   font-weight: 600;
   display: inline-block;
   margin-top: auto;
+  padding: 5px;
+  background-color: #fa9805;
+  border-radius: 2px;
 }
 
 .noticia-info a:hover {
-  color: #fa9805;
+  color: white;
+  background-color: #4ea1a0;
 }
 
 /* Setas */

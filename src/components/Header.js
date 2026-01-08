@@ -14,7 +14,7 @@ export default function Header() {
       ></video>
 
       <div className="header-content">
-        <h3>Viaje pelo Brasil com seu pet, descubra destinos e experiências incríveis</h3>
+        <h3>Viaje pelo Brasil com seu pet, descubra destinos e experiências incríveis!</h3>
       </div>
     </header>
   );
